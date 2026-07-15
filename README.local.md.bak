@@ -1,0 +1,28 @@
+# Personel Yönetimi
+
+Windows üzerinde çalışan personel, puantaj ve devam takip uygulaması.
+
+## Mimari
+
+- `PersonelYonetimi.Domain`: İş varlıkları ve değişmez iş kuralları
+- `PersonelYonetimi.Application`: Kullanım senaryoları ve dış dünya sözleşmeleri
+- `PersonelYonetimi.Infrastructure`: SQLite, dosya sistemi ve harici servis uygulamaları
+- `PersonelYonetimi.Desktop`: WPF kullanıcı arayüzü
+
+Bağımlılık yönü `Desktop -> Infrastructure -> Application -> Domain` şeklindedir.
+Domain katmanı başka hiçbir projeye bağımlı değildir.
+
+## Geliştirme
+
+Gereksinim: .NET 9 SDK ve Windows x64.
+
+```powershell
+dotnet restore .\PersonelYonetimi.slnx
+dotnet build .\PersonelYonetimi.slnx --no-restore
+```
+
+Yerel veritabanı ve fotoğraflar kaynak kod dizininde tutulmaz. Varsayılan çalışma
+dizini `%LOCALAPPDATA%\PersonelYonetimi` olacaktır.
+
+Mimari kararlar için `docs/architecture.md` dosyasına bakın.
+

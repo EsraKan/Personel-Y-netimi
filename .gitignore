@@ -1,0 +1,30 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.cache
+
+# Yerel çalışma verileri ve hassas personel kayıtları
+data/*.db
+data/*.db-*
+photos/**
+logs/**
+backups/**
+!data/.gitkeep
+!photos/.gitkeep
+!logs/.gitkeep
+!backups/.gitkeep
+
+# Yayın ve kurulum çıktıları
+artifacts/
+publish/
+deployment/output/
+
+# Yerel ortam ayarları
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+
