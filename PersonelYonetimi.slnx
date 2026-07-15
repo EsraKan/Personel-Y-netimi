@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PersonelYonetimi.Domain/PersonelYonetimi.Domain.csproj" />
+    <Project Path="src/PersonelYonetimi.Application/PersonelYonetimi.Application.csproj" />
+    <Project Path="src/PersonelYonetimi.Infrastructure/PersonelYonetimi.Infrastructure.csproj" />
+    <Project Path="src/PersonelYonetimi.Desktop/PersonelYonetimi.Desktop.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PersonelYonetimi.DomainVerification/PersonelYonetimi.DomainVerification.csproj" />
+    <Project Path="tests/PersonelYonetimi.SchemaVerification/PersonelYonetimi.SchemaVerification.csproj" />
+    <Project Path="tests/PersonelYonetimi.UiVerification/PersonelYonetimi.UiVerification.csproj" />
+  </Folder>
+</Solution>
